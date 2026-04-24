@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>What's in your kitchen?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>What's in your kitchen?</h1>
+    <p class="subtitle">Add your ingredients and let the AI craft the perfect recipe for you.</p>
+
+    <div class="input-row">
+      <input id="ingredientInput" type="text" placeholder="e.g. chicken, garlic, lemon…">
+      <button id="addBtn">+ Add</button>
+    </div>
+
+    <ul id="ingredientList" class="ingredient-list">
+      <li class="empty">lets add some ingredients</li>
+    </ul>
+
+    <button id="submitBtn" class="submit-btn">Find My Recipe</button>
+
+    <div id="result" class="result hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
